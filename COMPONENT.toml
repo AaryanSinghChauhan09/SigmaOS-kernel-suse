@@ -1,0 +1,28 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-kernel-suse"
+kind = "kernel"
+version = "6.4.0"
+format = "rpm-pkg"
+id = "sigmaos-kernel-suse"
+license = "GPL-3.0-or-later"
+description = "openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["kernel"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Component builds and functions correctly"
+next_milestone = "Integration with system profile"
+
+# ---
