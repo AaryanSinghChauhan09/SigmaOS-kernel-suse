@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-suse-maintenance
-description: Maintain SigmaOS-kernel-suse (sigmaos): openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility.
+description: "Maintain SigmaOS-kernel-suse (sigmaos): openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility."
 ---
 
 # SigmaOS-kernel-suse Maintenance & Parity Skill
