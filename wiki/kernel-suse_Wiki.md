@@ -1,6 +1,6 @@
 # SigmaOS-kernel-suse Component Wiki
 
-openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility.
+openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility
 
 ## Overview
 
