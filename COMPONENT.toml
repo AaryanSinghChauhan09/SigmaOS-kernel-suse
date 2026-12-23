@@ -8,6 +8,7 @@ kind = "kernel"
 version = "6.4.0"
 format = "rpm-pkg"
 id = "sigmaos-kernel-suse"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility."
 
