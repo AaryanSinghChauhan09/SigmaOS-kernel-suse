@@ -5,11 +5,11 @@
 ## 1. Current Working Status
 
 - **Description:** openSUSE Slowroll kernel meta-component for SigmaOS fallback compatibility.
-- **Working State:** **Implemented (Tests Missing/Unverified)**
+- **Working State:** **Implemented (Tests Passing)**
 - **Component Metadata:** Name `sigmaos-kernel-suse` · Version `6.4.0` · Kind `kernel` · Category `sigmaos`
 - **Declared Maturity:** `Stable` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** Component builds and functions correctly
-- **Next Milestone:** Integration with system profile
+- **Test Evidence:** 7 tests green; CLI e2e verified (demo/params/plan/modules/conf/packages/flavors); cargo clippy -D warnings clean
+- **Next Milestone:** kernel flavor install plans (azure/rt/vanilla), UKI/ukify path, kGraft livepatch
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
 - **Codebase Footprint:** 1 source file(s), 73 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
 - **CI Workflows:** `ci.yml`

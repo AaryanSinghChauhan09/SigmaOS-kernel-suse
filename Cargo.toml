@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-kernel-suse"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-suse"
+description = "openSUSE/SUSE kernel meta-component: zypper package plan, dracut modules, kernel cmdline"
+
+[lib]
+name = "sigmaos_kernel_suse_lib"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "sigmaos-kernel-suse"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "1.0"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
