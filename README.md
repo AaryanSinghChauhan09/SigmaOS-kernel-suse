@@ -45,6 +45,12 @@ implementation (siblings: `SigmaOS-kernel-ubuntu`,
 `SigmaOS-kernel-rhel`, `SigmaOS-kernel-rocky`,
 `SigmaOS-kernel-vanilla`).
 
+## See Also
+
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — Kernel interface for SigmaOS userspace — read-only inspection: release/version, boot cmdline, loaded modules, sysctl params, feature probes (namespaces, cgroups, eBPF, io_uring, LSM)
+- [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — system profiles
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
 ## Build & Test
 
 ```shn```sh
