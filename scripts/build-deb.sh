@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: openSUSE/SUSE kernel meta-component: zypper package plan, dracut modules, kernel cmdline
- openSUSE/SUSE kernel meta-component: zypper package plan, dracut modules, kernel cmdline
+ SigmaOS component: openSUSE/SUSE kernel meta-component: zypper package plan, dracut modules, kernel cmdline
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
