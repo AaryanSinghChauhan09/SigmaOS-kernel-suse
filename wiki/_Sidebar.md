@@ -1,6 +1,7 @@
 ## SigmaOS-kernel-suse
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kernel-suse — Development Plan
 - [kernel-suse_Wiki](kernel-suse_Wiki.md) — SigmaOS-kernel-suse Component Wiki
 
 ## Fleet
